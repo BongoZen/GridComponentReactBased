@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="Aberdeenplc.Grid" constructor="ContactMatchControl" version="0.0.1" display-name-key="ContactMatchControl" description-key="ContactMatchControl description" control-type="standard">
+    <property name="selectedContactId" display-name-key="Selected contact" description-key="Bind to a text field. Set to the id of the confirmed contact." of-type="SingleLine.Text" usage="bound" required="false" />
+    <resources>
+      <code path="index.ts" order="1" />
+    </resources>
+    <feature-usage>
+      <uses-feature name="WebAPI" required="true" />
+    </feature-usage>
+  </control>
+</manifest>
